@@ -1,0 +1,6 @@
+{
+  "name": "Shaheen Foods",
+  "description": "Premium B2B inventory management and wholesale ordering application for Shaheen Foods Belgium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
